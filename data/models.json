@@ -1,6 +1,13 @@
 [
   {
     "provider": "OpenAI",
+    "model": "GPT‑6.3 Astra",
+    "date": "2026-12-11",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+  },
+  {
+    "provider": "OpenAI",
     "model": "Reconstructing molecular structures",
     "date": "2026-12-10",
     "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
