@@ -1,5 +1,33 @@
 [
   {
+    "provider": "Google DeepMind",
+    "model": "How Gemini 4 is helping scientists accelerate their research",
+    "date": "2026-12-16",
+    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "description": ""
+  },
+  {
+    "provider": "Google DeepMind",
+    "model": "Gemini Decision 2",
+    "date": "2026-12-16",
+    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "description": ""
+  },
+  {
+    "provider": "OpenAI",
+    "model": "Dynamic Weird Machine Programming",
+    "date": "2026-12-15",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+  },
+  {
+    "provider": "OpenAI",
+    "model": "How Meesho lets AI clear low-risk pull requests",
+    "date": "2026-12-15",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "description": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
+  },
+  {
     "provider": "OpenAI",
     "model": "GPT‑6.3 Astra",
     "date": "2026-12-11",
