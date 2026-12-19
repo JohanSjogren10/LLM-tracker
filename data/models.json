@@ -1,6 +1,20 @@
 [
   {
     "provider": "Google DeepMind",
+    "model": "Gemini Helium",
+    "date": "2026-12-19",
+    "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+    "description": ""
+  },
+  {
+    "provider": "OpenAI",
+    "model": "Qodo reviews code 1.5x as fast",
+    "date": "2026-12-18",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "description": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>"
+  },
+  {
+    "provider": "Google DeepMind",
     "model": "Pushing the frontier of natural conversations",
     "date": "2026-12-17",
     "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
