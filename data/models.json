@@ -1,6 +1,13 @@
 [
   {
     "provider": "OpenAI",
+    "model": "A Sonnet for Another Machine",
+    "date": "2026-12-23",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "description": "<p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p>"
+  },
+  {
+    "provider": "OpenAI",
     "model": "GPT-Ada helps physicists make progress on decades-old problems",
     "date": "2026-12-21",
     "url": "https://openai.com/index/gpt-ada-physics",
