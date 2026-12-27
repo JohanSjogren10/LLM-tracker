@@ -1,5 +1,12 @@
 [
   {
+    "provider": "Google DeepMind",
+    "model": "Dedicated cryptanalysis safeguards for Gemini",
+    "date": "2026-12-27",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "description": ""
+  },
+  {
     "provider": "OpenAI",
     "model": "A Sonnet for Another Machine",
     "date": "2026-12-23",
